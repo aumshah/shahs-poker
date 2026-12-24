@@ -1,0 +1,15 @@
+# Build output
+target/
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local saved games
+files/
+
+# Original homework submission files (not for publishing)
+coursework/
