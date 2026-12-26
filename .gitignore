@@ -13,3 +13,9 @@ files/
 
 # Original homework submission files (not for publishing)
 coursework/
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+*.egg-info/
